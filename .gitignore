@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+**/.env
+
+# Build Files
+dist/
+build/
+
+# Coverage
+coverage/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# History (Optional)
+server/history.json
